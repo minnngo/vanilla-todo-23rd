@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vanilla-todo</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="todoCard">
+        <header class="todoHeader">
+          <button
+            type="button"
+            class="menuButton"
+            id="menuButton"
+            aria-label="메뉴 열기"
+          >
+            ☰
+          </button>
+
+          <div class="viewMenu hidden" id="viewMenu" aria-label="보기 방식 선택">
+            <button
+              type="button"
+              class="viewMenuButton"
+              data-view="daily"
+            >
+              Daily
+            </button>
+            <button
+              type="button"
+              class="viewMenuButton"
+              data-view="weekly"
+            >
+              Weekly
+            </button>
+          </div>
+
+          <h1 class="appTitle">To-Do</h1>
+        </header>
+
+        <section class="dateSection" aria-label="날짜 또는 주차 선택 영역">
+          <button
+            type="button"
+            class="dateButton prevDateButton"
+            aria-label="이전 날짜 또는 이전 주"
+          >
+            ◀
+          </button>
+
+          <p class="selectedDate" id="selectedDate">2026년 3월 14일</p>
+
+          <button
+            type="button"
+            class="dateButton nextDateButton"
+            aria-label="다음 날짜 또는 다음 주"
+          >
+            ▶
+          </button>
+        </section>
+
+        <section class="todoInputSection" aria-label="투두 입력 영역">
+          <form class="todoForm" id="todoForm">
+            <input
+              type="text"
+              id="todoInput"
+              class="todoInput"
+              name="todoInput"
+              placeholder="오늘의 할 일을 적어주세요!"
+              autocomplete="off"
+            />
+            <button type="submit" class="addButton">등록</button>
+          </form>
+        </section>
+
+        <section class="todoListSection" aria-label="투두 목록">
+          <ul class="todoList" id="todoList"></ul>
+        </section>
+
+        <section class="todoSummarySection" aria-label="투두 통계">
+          <div class="summaryCardList">
+            <article class="summaryCard">
+              <h3 class="summaryTitle">전체 투두</h3>
+              <p class="summaryValue" id="totalTodoCount">0개</p>
+            </article>
+
+            <article class="summaryCard">
+              <h3 class="summaryTitle">완료한 투두</h3>
+              <p class="summaryValue" id="completedTodoCount">0개</p>
+            </article>
+
+            <article class="summaryCard">
+              <h3 class="summaryTitle">달성률</h3>
+              <p class="summaryValue" id="achievementRate">0%</p>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
