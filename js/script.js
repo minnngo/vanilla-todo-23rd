@@ -43,7 +43,7 @@ function formatWeeklyDisplay(date) {
   const year = date.getFullYear();
   const month = date.getMonth() + 1;
   const week = getWeekOfMonth(date);
-  return `${year}년 ${month}월 ${week}째 주`;
+  return `${year}년 ${month}월 ${week}째주`;
 }
 
 function renderSelectedDate() {
